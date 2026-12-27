@@ -1,0 +1,36 @@
+# Local environment files and credentials
+.env
+.env.*
+*.env
+*.env.local
+!/.example.env
+!/.env.example
+
+# Python environments, caches and test output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# React and Vite
+node_modules/
+.vite/
+dist/
+coverage/
+
+# Local uploads, extracted repositories and vector databases
+/storage/
+chroma_db/
+*.sqlite
+*.sqlite3
+*.db
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db
